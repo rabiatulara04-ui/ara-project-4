@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#c58b52">
+  <title>Beranda | Kebun Ceria</title>
+  <link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
+  <!-- bootstrap, ikon, dan font lewat CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&family=Lilita+One&family=Patrick+Hand&display=swap" rel="stylesheet">
+  <!-- paling akhir supaya bisa menimpa bootstrap -->
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body class="page-landing">
+  <div class="scene" aria-hidden="true">
+    <img class="cloud c1" src="assets/img/cloud.svg" alt="">
+    <img class="cloud c2" src="assets/img/cloud.svg" alt="">
+    <img class="cloud c3" src="assets/img/cloud.svg" alt="">
+    <img class="sun-img" src="assets/img/sun.svg" alt="">
+    <img class="hills" src="assets/img/hills.svg" alt="">
+  </div>
+  <nav class="navbar navbar-expand-lg navbar-garden sticky-top">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+        <img src="assets/img/logo.svg" alt="Logo Kebun Ceria" width="48" height="48" class="logo-bounce">
+        <span class="brand-text">Kebun Ceria</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Buka menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Beranda</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">Tentang</a></li>
+          <li class="nav-item" data-auth="in"><a class="nav-link" href="dashboard.html">Kebunku</a></li>
+          <li class="nav-item" data-auth="out"><a class="nav-link" href="login.html">Masuk</a></li>
+          <li class="nav-item" data-auth="out"><a class="btn btn-game btn-game-orange btn-sm" href="register.html">Daftar</a></li>
+          <li class="nav-item" data-auth="in"><button class="btn btn-game btn-game-red btn-sm" id="btnLogout" type="button">Keluar</button></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="container position-relative">
+      <div class="row align-items-center gy-5">
+        <div class="col-lg-6">
+          <div class="sign">
+            <h1>Kebun Kecil,<br>Panen Gede.</h1>
+          </div>
+          <p class="hand-text mt-4 mb-4">Tanam wortel, siram tomat, jual stroberi. Santai aja, tanamannya nggak ngambek kalau telat disiram. Paling cuma panennya yang agak lama.</p>
+          <div class="d-flex flex-wrap gap-3">
+            <a href="register.html" class="btn btn-game btn-game-orange btn-lg" data-auth="out">Mulai Berkebun</a>
+            <a href="login.html" class="btn btn-game btn-game-cream btn-lg" data-auth="out">Sudah Punya Akun</a>
+            <a href="dashboard.html" class="btn btn-game btn-game-orange btn-lg" data-auth="in">Lanjut Berkebun</a>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="hero-wrap">
+            <img class="deco d1" src="assets/img/coin.svg" alt="">
+            <img class="deco d2" src="assets/img/drop.svg" alt="">
+            <img class="butterfly-img" src="assets/img/butterfly.svg" alt="">
+            <div class="hero-board">
+              <div class="mini-plot"><img class="soil" src="assets/img/soil.svg" alt=""><img class="plant" src="assets/img/carrot.svg" alt="Wortel"></div>
+              <div class="mini-plot"><img class="soil" src="assets/img/soil-wet.svg" alt=""><img class="plant" src="assets/img/tomato.svg" alt="Tomat" style="animation-delay:.5s"></div>
+              <div class="mini-plot"><img class="soil" src="assets/img/soil.svg" alt=""><img class="plant" src="assets/img/sunflower.svg" alt="Bunga matahari" style="animation-delay:1s"></div>
+              <div class="mini-plot"><img class="soil" src="assets/img/soil-wet.svg" alt=""><img class="plant" src="assets/img/strawberry.svg" alt="Stroberi" style="animation-delay:1.5s"></div>
+            </div>
+            <div class="hero-yard"><div class="ayam"><div class="ayam-flip"><img src="assets/img/ayam.svg" alt="Ayam"></div></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+  <div class="fence" aria-hidden="true"></div>
+
+  <section class="section">
+    <div class="container">
+      <h2 class="section-sign"><span>Cara Mainnya</span></h2>
+      <div class="row g-4 g-lg-5 mt-1">
+        <div class="col-md-4"><div class="note"><h3>1. Beli benih</h3><p class="mb-0">Pilih benih di toko, terus ketuk tanah yang kosong. Wortel paling murah, pas buat modal awal.</p></div></div>
+        <div class="col-md-4"><div class="note note-pink"><h3>2. Siram seperlunya</h3><p class="mb-0">Ketuk tanaman yang lagi tumbuh. Satu tanaman maksimal 3 kali, airnya juga ada batasnya lho.</p></div></div>
+        <div class="col-md-4"><div class="note note-green"><h3>3. Panen kalau berbintang</h3><p class="mb-0">Bintang kuning artinya sudah matang. Ketuk, koin masuk. Ulangi sampai kebunmu penuh.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section pt-0">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-9">
+          <h2 class="section-sign"><span>Isi Toko Benih</span></h2>
+          <div class="chalkboard mt-2">
+          <div class="chalk-row">
+            <img src="assets/img/carrot.svg" alt="Wortel">
+            <div class="flex-grow-1"><div class="chalk-name">Wortel</div><div class="chalk-detail">tumbuh 12 detik, dijual 24 koin</div></div>
+            <div class="price-tag">10</div>
+            <div class="chalk-lvl">Lv 1</div>
+          </div>
+          <div class="chalk-row">
+            <img src="assets/img/tomato.svg" alt="Tomat">
+            <div class="flex-grow-1"><div class="chalk-name">Tomat</div><div class="chalk-detail">tumbuh 25 detik, dijual 50 koin</div></div>
+            <div class="price-tag">20</div>
+            <div class="chalk-lvl">Lv 1</div>
+          </div>
+          <div class="chalk-row">
+            <img src="assets/img/sunflower.svg" alt="Bunga Matahari">
+            <div class="flex-grow-1"><div class="chalk-name">Bunga Matahari</div><div class="chalk-detail">tumbuh 40 detik, dijual 88 koin</div></div>
+            <div class="price-tag">35</div>
+            <div class="chalk-lvl">Lv 2</div>
+          </div>
+          <div class="chalk-row">
+            <img src="assets/img/strawberry.svg" alt="Stroberi">
+            <div class="flex-grow-1"><div class="chalk-name">Stroberi</div><div class="chalk-detail">tumbuh 60 detik, dijual 145 koin</div></div>
+            <div class="price-tag">55</div>
+            <div class="chalk-lvl">Lv 3</div>
+          </div>
+          </div>
+          <div class="text-center mt-5">
+            <a href="register.html" class="btn btn-game btn-game-orange btn-lg" data-auth="out">Bikin Kebunku</a>
+            <a href="dashboard.html" class="btn btn-game btn-game-orange btn-lg" data-auth="in">Ke Kebunku</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer-garden">
+    <div class="container d-flex flex-wrap justify-content-between align-items-center gap-2">
+      <span class="d-flex align-items-center gap-2"><img src="assets/img/ayam.svg" alt="" width="40"> Kebun Ceria, dibuat buat seru-seruan.</span>
+      <span><a href="index.html">Beranda</a> &middot; <a href="about.html">Tentang</a></span>
+    </div>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#c58b52">
+  <title>Tentang | Kebun Ceria</title>
+  <link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
+  <!-- bootstrap, ikon, dan font lewat CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&family=Lilita+One&family=Patrick+Hand&display=swap" rel="stylesheet">
+  <!-- paling akhir supaya bisa menimpa bootstrap -->
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body class="page-about">
+  <div class="scene" aria-hidden="true">
+    <img class="cloud c1" src="assets/img/cloud.svg" alt="">
+    <img class="cloud c2" src="assets/img/cloud.svg" alt="">
+    <img class="cloud c3" src="assets/img/cloud.svg" alt="">
+    <img class="sun-img" src="assets/img/sun.svg" alt="">
+    <img class="hills" src="assets/img/hills.svg" alt="">
+  </div>
+  <nav class="navbar navbar-expand-lg navbar-garden sticky-top">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+        <img src="assets/img/logo.svg" alt="Logo Kebun Ceria" width="48" height="48" class="logo-bounce">
+        <span class="brand-text">Kebun Ceria</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Buka menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+          <li class="nav-item"><a class="nav-link" href="index.html">Beranda</a></li>
+          <li class="nav-item"><a class="nav-link active" href="about.html">Tentang</a></li>
+          <li class="nav-item" data-auth="in"><a class="nav-link" href="dashboard.html">Kebunku</a></li>
+          <li class="nav-item" data-auth="out"><a class="nav-link" href="login.html">Masuk</a></li>
+          <li class="nav-item" data-auth="out"><a class="btn btn-game btn-game-orange btn-sm" href="register.html">Daftar</a></li>
+          <li class="nav-item" data-auth="in"><button class="btn btn-game btn-game-red btn-sm" id="btnLogout" type="button">Keluar</button></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="section">
+    <div class="container" style="max-width: 900px">
+      <div class="row align-items-center g-4 mb-5">
+        <div class="col-md-4 text-center"><img src="assets/img/petani.svg" alt="Pak Tani" class="about-farmer"></div>
+        <div class="col-md-8">
+          <div class="sign"><h1>Tentang Kebun Ceria</h1></div>
+          <p class="hand-text mt-4 mb-0">Ini game berkebun santai. Nggak ada musuh, nggak ada timer yang bikin panik. Cuma kamu, sepetak tanah, dan seekor ayam yang suka lewat. Kalau lagi beruntung, ayamnya bertelur.</p>
+        </div>
+      </div>
+
+      <h2 class="section-sign"><span>Sering Ditanyain</span></h2>
+      <div class="accordion mt-3 mb-5" id="faq">
+        <div class="accordion-item">
+          <h3 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#q1">Cara menanamnya gimana?</button></h3>
+          <div id="q1" class="accordion-collapse collapse show" data-bs-parent="#faq"><div class="accordion-body">Pilih benih di Toko Benih, lalu ketuk petak yang kosong. Koinmu berkurang sesuai harga benih.</div></div>
+        </div>
+        <div class="accordion-item">
+          <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q2">Buat apa menyiram?</button></h3>
+          <div id="q2" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body">Tiap siraman memotong waktu tumbuh. Satu tanaman bisa disiram sampai 3 kali. Air terisi lagi pelan-pelan, jadi jangan dihabisin sekaligus.</div></div>
+        </div>
+        <div class="accordion-item">
+          <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q3">Ayamnya buat apa?</button></h3>
+          <div id="q3" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body">Ketuk ayamnya di halaman belakang. Kadang dia ngasih telur yang bisa jadi koin, tapi dia butuh istirahat dulu antar telur.</div></div>
+        </div>
+        <div class="accordion-item">
+          <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q4">Progresku disimpan di mana?</button></h3>
+          <div id="q4" class="accordion-collapse collapse" data-bs-parent="#faq"><div class="accordion-body">Di browser kamu (localStorage). Tanaman tetap tumbuh walau halaman ditutup. Kalau ganti browser atau hapus data situs, progresnya ikut hilang.</div></div>
+        </div>
+      </div>
+
+      <h2 class="section-sign"><span>Daftar Tanaman</span></h2>
+      <div class="panel p-3 mt-3 mb-5">
+        <div class="table-responsive">
+          <table class="table table-garden align-middle text-center mb-0">
+            <thead><tr><th></th><th class="text-start">Nama</th><th>Benih</th><th>Tumbuh</th><th>Jual</th><th>Level</th></tr></thead>
+            <tbody><tr><td><img src="assets/img/carrot.svg" alt="Wortel" width="46"></td><td class="text-start fw-semibold">Wortel</td><td>10</td><td>12 dtk</td><td>24</td><td>1</td></tr><tr><td><img src="assets/img/tomato.svg" alt="Tomat" width="46"></td><td class="text-start fw-semibold">Tomat</td><td>20</td><td>25 dtk</td><td>50</td><td>1</td></tr><tr><td><img src="assets/img/sunflower.svg" alt="Bunga Matahari" width="46"></td><td class="text-start fw-semibold">Bunga Matahari</td><td>35</td><td>40 dtk</td><td>88</td><td>2</td></tr><tr><td><img src="assets/img/strawberry.svg" alt="Stroberi" width="46"></td><td class="text-start fw-semibold">Stroberi</td><td>55</td><td>60 dtk</td><td>145</td><td>3</td></tr></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="text-center">
+        <a href="register.html" class="btn btn-game btn-game-orange btn-lg" data-auth="out">Ayo Mulai</a>
+        <a href="dashboard.html" class="btn btn-game btn-game-orange btn-lg" data-auth="in">Balik ke Kebun</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer-garden">
+    <div class="container d-flex flex-wrap justify-content-between align-items-center gap-2">
+      <span class="d-flex align-items-center gap-2"><img src="assets/img/ayam.svg" alt="" width="40"> Kebun Ceria, dibuat buat seru-seruan.</span>
+      <span><a href="index.html">Beranda</a> &middot; <a href="about.html">Tentang</a></span>
+    </div>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
